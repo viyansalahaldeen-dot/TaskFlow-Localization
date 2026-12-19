@@ -1,0 +1,15 @@
+{
+"app_name": "TaskFlow",
+"welcome_message": "Welcome to TaskFlow",
+"login": "Log in",
+"signup": "Sign up",
+"email": "Email address",
+"password": "Password",
+"forgot_password": "Forgot password?",
+"home": "Home",
+"my_tasks": "My Tasks",
+"add_task": "Add Task",
+"settings": "Settings",
+"profile": "Profile",
+"logout": "Log out"
+}

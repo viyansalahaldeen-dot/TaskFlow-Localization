@@ -1,0 +1,15 @@
+{
+"app_name": "TaskFlow",
+"welcome_message": "مرحباً بك في TaskFlow",
+"login": "تسجيل الدخول",
+"signup": "إنشاء حساب",
+"email": "البريد الإلكتروني",
+"password": "كلمة المرور",
+"forgot_password": "هل نسيت كلمة المرور؟",
+"home": "الرئيسية",
+"my_task": "مهامي",
+"add_task": "إضافة مهمة",
+"settings": "الإعدادات",
+"profile": "الملف الشخصي",
+"logout": "تسجيل الخروج"
+}
